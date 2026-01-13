@@ -73,7 +73,7 @@ void Car_control(Car_Typedef car)
 void Car_init(Car_Typedef* car, GPIO_TypeDef *io_port_L, uint16_t io_pin_L, TIM_HandleTypeDef *timL, uint32_t chanelL,
 	GPIO_TypeDef *io_port_R, uint16_t io_pin_R, TIM_HandleTypeDef *timR, uint32_t chanelR)
 {
-	car -> state = MOVE_FW;
+	car -> state = STOP;
 	car -> speed = 100;
 	
 	Motor_init(&motorL, io_port_L, io_pin_L, timL, chanelL);
